@@ -70,11 +70,6 @@ define("TEMP_DIR", "/var/cache/fusiondirectory/tmp/"); /* FusionDirectory tmp di
 define("CONFIG_TEMPLATE_DIR", "/var/cache/fusiondirectory/template/"); /* FusionDirectory template directory */
 
 /*!
- * \brief Directory containing the vacation files
- */
-define("SUPANN_DIR", "/etc/fusiondirectory/supann/"); /* FusionDirectory supann template directory */
-
-/*!
  * \brief name of the class.cache file
  */
 define("CLASS_CACHE", "class.cache"); /* name of the class cache */
