@@ -560,19 +560,6 @@ class msgPool
   }
 
   /*!
-   * \brief Display error about communication failure with the infrastructure service
-   *
-   * \param string $error The error of the communication failure
-   */
-  public static function siError ($error = '')
-  {
-    if ($error == '') {
-      return htmlescape(_('Communication failure with the infrastructure service!'));
-    }
-    return nl2br(htmlescape(sprintf(_("Communication failure with the infrastructure service:\n\nError: %s"), $error)));
-  }
-
-  /*!
    * \brief Display checking for a support
    *
    * \param string $what Name of the support
