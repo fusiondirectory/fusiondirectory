@@ -430,15 +430,6 @@ function get_ou ($name)
     'phoneMacroRDN'       => 'ou=macros,ou=asterisk,ou=configs,ou=systems,',
     'phoneConferenceRDN'  => 'ou=conferences,ou=asterisk,ou=configs,ou=systems,',
 
-    'faiBaseRDN'      => 'ou=fai,ou=configs,ou=systems,',
-    'faiScriptRDN'    => 'ou=scripts,',
-    'faiHookRDN'      => 'ou=hooks,',
-    'faiTemplateRDN'  => 'ou=templates,',
-    'faiVariableRDN'  => 'ou=variables,',
-    'faiProfileRDN'   => 'ou=profiles,',
-    'faiPackageRDN'   => 'ou=packages,',
-    'faiPartitionRDN' => 'ou=disk,',
-
     'debconfRDN'      => 'ou=debconf,',
 
     'supannStructuresRDN' => 'ou=structures,',
