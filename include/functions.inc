@@ -425,8 +425,6 @@ function get_ou ($name)
 
     'faxBlocklistRDN'     => 'ou=gofax,ou=systems,',
     'aclRoleRDN'          => 'ou=aclroles,',
-    'phoneMacroRDN'       => 'ou=macros,ou=asterisk,ou=configs,ou=systems,',
-    'phoneConferenceRDN'  => 'ou=conferences,ou=asterisk,ou=configs,ou=systems,',
 
     'supannStructuresRDN' => 'ou=structures,',
 
