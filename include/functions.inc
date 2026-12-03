@@ -421,8 +421,6 @@ function get_ou ($name)
     'componentRDN'            => 'ou=netdevices,ou=systems,',
     'mobilePhoneRDN'          => 'ou=mobile,ou=systems,',
 
-    'inventoryRDN'            => 'ou=inventory,',
-
     'ipmiRDN'                 => 'ou=ipmi,',
 
     'faxBlocklistRDN'     => 'ou=gofax,ou=systems,',
