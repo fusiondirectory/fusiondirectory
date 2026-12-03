@@ -423,7 +423,6 @@ function get_ou ($name)
 
     'ipmiRDN'                 => 'ou=ipmi,',
 
-    'faxBlocklistRDN'     => 'ou=gofax,ou=systems,',
     'aclRoleRDN'          => 'ou=aclroles,',
 
     'supannStructuresRDN' => 'ou=structures,',
