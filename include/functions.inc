@@ -430,8 +430,6 @@ function get_ou ($name)
     'phoneMacroRDN'       => 'ou=macros,ou=asterisk,ou=configs,ou=systems,',
     'phoneConferenceRDN'  => 'ou=conferences,ou=asterisk,ou=configs,ou=systems,',
 
-    'debconfRDN'      => 'ou=debconf,',
-
     'supannStructuresRDN' => 'ou=structures,',
 
     'sudoRDN'     => 'ou=sudoers,',
