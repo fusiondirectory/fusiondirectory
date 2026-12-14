@@ -52,7 +52,7 @@ class reference extends simplePlugin
         'attrs'     => [
           new FakeAttribute('refs')
         ],
-        'template'  => get_template_path('contents.tpl', TRUE, dirname(__FILE__))
+        'template'  => get_template_path('contents.tpl')
       ],
     ];
   }

@@ -201,7 +201,7 @@ class aclManagement extends management
     $smarty = get_smarty();
     $smarty->assign('objects', $objects);
     $smarty->assign('multiple', TRUE);
-    return $smarty->fetch(get_template_path('remove.tpl', TRUE, dirname(__FILE__)));
+    return $smarty->fetch(get_template_path('remove.tpl'));
   }
 
   protected function renderFilter (): string

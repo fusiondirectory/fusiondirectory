@@ -47,7 +47,7 @@ class pluginsManager extends simplePlugin
         'name'  => _('Plugins List'),
         'plShortName'   => _('Plugins List'),
         'attrs' => [new FakeAttribute('pluginsList')],
-        'template' => get_template_path('plugins_list.tpl', TRUE, dirname(__FILE__)),
+        'template' => get_template_path('plugins_list.tpl'),
       ],
     ];
   }

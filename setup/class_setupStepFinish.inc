@@ -28,7 +28,7 @@ class setupStepFinish extends setupStep
     return [
       'welcome' => [
         'name'      => _('Welcome'),
-        'template'  => get_template_path("setup_finish.tpl", TRUE, dirname(__FILE__)),
+        'template'  => get_template_path("setup_finish.tpl"),
         'attrs'     => [
         ]
       ]
