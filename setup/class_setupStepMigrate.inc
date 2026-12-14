@@ -221,7 +221,7 @@ class setupStepMigrate extends setupStep
       'checks' => [
         'class'     => ['fullwidth'],
         'name'      => _('PHP module and extension checks'),
-        'template'  => get_template_path("setup_migrate.tpl"),
+        'template'  => get_template_path("setup/setup_migrate.tpl"),
         'attrs'     => [
           new FakeAttribute('checks')
         ]
@@ -459,7 +459,7 @@ class setupStepMigrate extends setupStep
   {
     /* Refresh $this->rootOC_details */
     $checkobj->run();
-    $this->openDialog(new StepMigrateDialog($checkobj, 'setup_migrate_baseOC.tpl', $this->rootOC_details));
+    $this->openDialog(new StepMigrateDialog($checkobj, 'setup/setup_migrate_baseOC.tpl', $this->rootOC_details));
   }
 
   function check_baseOC_migrate_confirm ()
@@ -669,7 +669,7 @@ class setupStepMigrate extends setupStep
     $var              = $checkobj->name.'_toMigrate';
     $infos['entries'] = $this->$var;
 
-    $this->openDialog(new StepMigrateDialog($checkobj, 'setup_migrate_accounts.tpl', $infos));
+    $this->openDialog(new StepMigrateDialog($checkobj, 'setup/setup_migrate_accounts.tpl', $infos));
   }
 
   function check_multipleGeneric_migrate_refresh (&$checkobj, $infos)
@@ -864,7 +864,7 @@ class setupStepMigrate extends setupStep
       'password'  => '',
       'password2' => '',
     ];
-    $this->openDialog(new StepMigrateDialog($checkobj, 'setup_migrate_adminAccount.tpl', $infos));
+    $this->openDialog(new StepMigrateDialog($checkobj, 'setup/setup_migrate_adminAccount.tpl', $infos));
   }
 
   function check_adminAccount_migrate_confirm (&$checkobj)

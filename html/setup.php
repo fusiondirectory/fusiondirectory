@@ -142,4 +142,4 @@ if ($error_collector != "") {
 
 $smarty->assign("version", FD_VERSION);
 
-echo $header.$smarty->fetch("$BASE_DIR/setup/setup_frame.tpl");
+echo $header.$smarty->fetch(get_template_path("setup/setup_frame.tpl"));
