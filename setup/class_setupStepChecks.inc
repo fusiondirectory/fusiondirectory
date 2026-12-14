@@ -28,14 +28,14 @@ class setupStepChecks extends setupStep
     return [
       'modules' => [
         'name'      => _('PHP module and extension checks'),
-        'template'  => get_template_path("setup_checks.tpl", TRUE, dirname(__FILE__)),
+        'template'  => get_template_path("setup_checks.tpl"),
         'attrs'     => [
           new FakeAttribute('basic_checks')
         ]
       ],
       'setup' => [
         'name'      => _('PHP setup configuration'),
-        'template'  => get_template_path("setup_checks.tpl", TRUE, dirname(__FILE__)),
+        'template'  => get_template_path("setup_checks.tpl"),
         'attrs'     => [
           new FakeAttribute('config_checks')
         ]

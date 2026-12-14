@@ -98,7 +98,7 @@ class StepMigrateDialog implements FusionDirectoryDialog
   {
     $smarty = get_smarty();
     $smarty->assign('infos', $this->infos);
-    return $smarty->fetch(get_template_path($this->tplfile, TRUE, dirname(__FILE__)));
+    return $smarty->fetch(get_template_path($this->tplfile));
   }
 
   protected function handleFinish ()
@@ -221,7 +221,7 @@ class setupStepMigrate extends setupStep
       'checks' => [
         'class'     => ['fullwidth'],
         'name'      => _('PHP module and extension checks'),
-        'template'  => get_template_path("setup_migrate.tpl", TRUE, dirname(__FILE__)),
+        'template'  => get_template_path("setup_migrate.tpl"),
         'attrs'     => [
           new FakeAttribute('checks')
         ]
