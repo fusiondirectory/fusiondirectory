@@ -22,7 +22,6 @@
 /**
  * @var Smarty $smarty                  Defined in php_setup.inc
  * @var string $BASE_DIR                Defined in php_setup.inc
- * @var string $ssl                     Defined in php_setup.inc
  * @var string $error_collector         Defined in php_setup.inc
  * @var string $error_collector_mailto  Defined in php_setup.inc
  */

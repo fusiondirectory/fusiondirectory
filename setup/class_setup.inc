@@ -280,7 +280,6 @@ class setup implements FusionDirectoryDialog
     /* Fill missing values needed by config file template (config step not done yet) */
     $cv['fdLogging']        = FALSE;
     $cv['fdDisplayErrors']  = FALSE;
-    $cv['fdForceSSL']       = TRUE;
     $cv['debugLevel']       = 0;
     $smarty->assign('cv',                       xmlentities($cv));
     $smarty->assign('templateCompileDirectory', SPOOL_DIR);
