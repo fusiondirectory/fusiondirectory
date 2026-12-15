@@ -49,7 +49,7 @@ class setupStepFinish extends setupStep
     $cv['debugLevel'] = $this->parent->getDebugLevel();
     $smarty->assign('cv',                       xmlentities($cv));
     $smarty->assign('templateCompileDirectory', SPOOL_DIR);
-    return $smarty->fetch(CONFIG_TEMPLATE_DIR.CONFIG_FILE);
+    return $smarty->fetch(get_template_path('fusiondirectory.tpl'));
   }
 
   public function readPost ()
