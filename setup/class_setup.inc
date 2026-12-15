@@ -283,7 +283,7 @@ class setup implements FusionDirectoryDialog
     $cv['debugLevel']       = 0;
     $smarty->assign('cv',                       xmlentities($cv));
     $smarty->assign('templateCompileDirectory', SPOOL_DIR);
-    $xml = $smarty->fetch(CONFIG_TEMPLATE_DIR.CONFIG_FILE);
+    $xml = $smarty->fetch(get_template_path('fusiondirectory.tpl'));
     $config->parse_data($xml);
     $config->set_current($config->data['MAIN']['DEFAULT']);
     session::un_set('plist');
