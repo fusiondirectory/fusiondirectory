@@ -34,7 +34,6 @@ header('X-Frame-Options: deny');
 /**
  * @var Smarty $smarty    Defined in php_setup.inc
  * @var string $BASE_DIR  Defined in php_setup.inc
- * @var string $ssl       Defined in php_setup.inc
  */
 
 /*****************************************************************************
