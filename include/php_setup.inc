@@ -321,9 +321,20 @@ ini_set('include_path', ".:$BASE_DIR/include:" . PHP_DIR . ':' . PEAR_DIR);
 /* Do smarty setup */
 require(SMARTY);
 
-$smarty = new Smarty;
+$smarty = new Smarty();
 
-$smarty->setTemplateDir($BASE_DIR . '/ihtml/');
+$templatebase = ($BASE_DIR . '/ihtml/');
+
+$my_security_policy = new Smarty_Security($smarty);
+
+$my_security_policy->php_functions = ['isset', 'empty', 'count', 'sizeof', 'is_array'];
+$my_security_policy->php_modifiers = ['escape','count'];
+$my_security_policy->secure_dir = ['$templatebase'];
+
+$smarty->enableSecurity($my_security_policy);
+
+$smarty->setTemplateDir($templatebase);
+
 $smarty->caching = Smarty::CACHING_OFF;
 $smarty->assign('css_files', []);
 $smarty->assign('js_files', []);
