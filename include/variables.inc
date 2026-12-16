@@ -64,17 +64,10 @@ define("LOCALE_DIR", "/var/cache/fusiondirectory/locale/"); /* FusionDirectory l
  */
 define("TEMP_DIR", "/var/cache/fusiondirectory/tmp/"); /* FusionDirectory tmp directory */
 
-
 /*!
  * \brief Global html mail template directory
  */
 define("MAIL_HTML_DIR", "/var/cache/fusiondirectory/mailtemplate/"); /* FusionDirectory tmp directory */
-
-
-/*!
- * \brief Directory containing the configuration template
- */
-define("CONFIG_TEMPLATE_DIR", "/var/cache/fusiondirectory/template/"); /* FusionDirectory template directory */
 
 /*!
  * \brief name of the class.cache file
