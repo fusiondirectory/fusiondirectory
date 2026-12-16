@@ -60,11 +60,6 @@ define("CACHE_DIR", "/var/cache/fusiondirectory/"); /* FusionDirectory var direc
 define("LOCALE_DIR", "/var/cache/fusiondirectory/locale/"); /* FusionDirectory locale directory */
 
 /*!
- * \brief Global tmp dir
- */
-define("TEMP_DIR", "/var/cache/fusiondirectory/tmp/"); /* FusionDirectory tmp directory */
-
-/*!
  * \brief Global html mail template directory
  */
 define("MAIL_HTML_DIR", "/var/cache/fusiondirectory/mailtemplate/"); /* FusionDirectory tmp directory */
