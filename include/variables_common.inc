@@ -51,16 +51,6 @@ define("PHP_DIR", "/usr/share/php"); /*! Define php directory */
 define("PEAR_DIR", "/usr/share/php"); /*! Define PEAR directory */
 
 /*!
- * \brief fpdf library path
- */
-define("FPDF", "/usr/share/php/fpdf/fpdf.php"); /*! Define fpdf library path */
-
-/*!
- * \brief Global FPDF FONT define
- */
-define("FPDF_FONTPATH", "/usr/share/php/fpdf/font/"); /*! Define fpdf font path  */
-
-/*!
  * \brief FusionDirectory Version
  */
 define("FD_VERSION", "1.5"); /*! Define FusionDirectory version */
