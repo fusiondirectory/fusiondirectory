@@ -27,17 +27,15 @@
 
 require_once('variables_common.inc');
 
-if (!defined("CONFIG_DIR")) {
+/*!
+ * \brief Path for FusionDirectory configuration directory
+ */
   define("CONFIG_DIR", "/etc/fusiondirectory/"); /* FusionDirectory etc path */
-}
 
 /*!
- * \brief Allow setting the config file in the apache configuration
- *   e.g.  SetEnv CONFIG_FILE fusiondirectory.conf 1.0
+ * \brief Path for FusionDirectory configuration file
  */
-if (!defined("CONFIG_FILE")) {
   define("CONFIG_FILE", "fusiondirectory.conf"); /* FusionDirectory filename */
-}
 
 /*!
  * \brief Path for smarty3 libraries
