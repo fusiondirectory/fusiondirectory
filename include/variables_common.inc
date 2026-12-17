@@ -46,11 +46,6 @@ if (isset($_SERVER['CONFIG_FILE'])) {
 define("PHP_DIR", "/usr/share/php"); /*! Define php directory */
 
 /*!
- * \brief php pear path
- */
-define("PEAR_DIR", "/usr/share/php"); /*! Define PEAR directory */
-
-/*!
  * \brief FusionDirectory Version
  */
 define("FD_VERSION", "1.5"); /*! Define FusionDirectory version */
