@@ -329,7 +329,7 @@ $my_security_policy = new Smarty_Security($smarty);
 
 $my_security_policy->php_functions = ['isset', 'empty', 'count', 'sizeof', 'is_array'];
 $my_security_policy->php_modifiers = ['escape','count'];
-$my_security_policy->secure_dir = ['$templatebase'];
+$my_security_policy->secure_dir = [$templatebase];
 
 $smarty->enableSecurity($my_security_policy);
 
